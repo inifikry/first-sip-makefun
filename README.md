@@ -13,3 +13,5 @@ Run it with:
 ```sh
 python3 main.py
 ```
+
+The output file contains that one sentence and nothing else.
